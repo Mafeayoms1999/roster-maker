@@ -1,1 +1,1 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Program%20Files/Git/roster-maker/sw.js', { scope: '/Program%20Files/Git/roster-maker/' })})}
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/roster-maker/sw.js', { scope: '/roster-maker/' })})}
